@@ -1,0 +1,17 @@
+核心文件校验（相对于 OFXR-DLSSNR-AMD-v11-runtime\OFXR-Bridge\）
+
+文件                                                                       字节  MD5
+-------------------------------------------------------------- ------------  --------------------------------
+ofxr\XR_APILAYER_XRFrameBridge_diagnostic.dll                        606720  54F157B67EFDF32686E044A0E99D841E
+ofxr\nvngx.dll_dlssnr.dll                                          10225708  25D347B46AE532D546826E83EF82C050
+ofxr\nvngx_dlssnr.dll                                              10225708  25D347B46AE532D546826E83EF82C050
+ofxr\dlssnr-amd.ini                                                    4204  663A63E52B47FC0368E32AA67485C2EC
+ofxr\nr_fovea.txt                                                        32  60B71F26790FFF514C04857314EBD745
+ofxr\nr_layers.ini                                                     1899  A251FBDACD4FD96E8EED84DEC2CB4ABE
+ofxr\nr_debug.txt                                                         3  21438EF4B9AD4FC266B6129A2F60DE29
+ofxr\ofxr_bridge.ini                                                    169  45605005A50E328476B8C2A946CFB829
+OFXRBridgeTray.exe                                                   357376  49C3E543CE5953F9AB05F7A7C79AA5FA
+ofxr\dlssnr-amd\CC_SMALL_FP8_OPTIMIZED.bin                        113959767  BE73F920D0D1DDAA824231C7D137442C
+ofxr\dlssnr-amd\CC_SILVER_AARDWOLD.bin                            147756560  5D26D1DE7E71E33A13910A800E4C3B73
+ofxr\dlssnr-amd\CC_SMALL_FP8.bin                                  113917248  84F33637648DB4B37264F77D51D3B8D0
+ofxr\dlssnr-amd\dlssnr-amd.default.ini                                34111  60EC751FFE2DB71F11FB9051B673A532
